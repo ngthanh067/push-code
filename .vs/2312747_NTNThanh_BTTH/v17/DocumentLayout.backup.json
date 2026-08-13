@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|d:\\kinh te dai cuong\\2312747_ntnthanh_btth\\btthietkeform\\frmbai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|solutionrelative:btthietkeform\\frmbai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|d:\\kinh te dai cuong\\2312747_ntnthanh_btth\\btthietkeform\\frmbai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|solutionrelative:btthietkeform\\frmbai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|d:\\kinh te dai cuong\\2312747_ntnthanh_btth\\btthietkeform\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|solutionrelative:btthietkeform\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|d:\\kinh te dai cuong\\2312747_ntnthanh_btth\\btthietkeform\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|solutionrelative:btthietkeform\\frmchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|d:\\kinh te dai cuong\\2312747_ntnthanh_btth\\btthietkeform\\frmbai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|solutionrelative:btthietkeform\\frmbai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|d:\\kinh te dai cuong\\2312747_ntnthanh_btth\\btthietkeform\\frmbai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|solutionrelative:btthietkeform\\frmbai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|d:\\kinh te dai cuong\\2312747_ntnthanh_btth\\btthietkeform\\frmbai2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8EFE1F-80EA-438A-B630-7804168292E0}|BTThietKeForm\\BTThietKeForm.csproj|solutionrelative:btthietkeform\\frmbai2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmBai4.cs",
+              "DocumentMoniker": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai4.cs",
+              "RelativeDocumentMoniker": "BTThietKeForm\\frmBai4.cs",
+              "ToolTip": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai4.cs",
+              "RelativeToolTip": "BTThietKeForm\\frmBai4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T15:23:12.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmBai4.cs [Design]",
+              "DocumentMoniker": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai4.cs",
+              "RelativeDocumentMoniker": "BTThietKeForm\\frmBai4.cs",
+              "ToolTip": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai4.cs [Design]",
+              "RelativeToolTip": "BTThietKeForm\\frmBai4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T15:16:22.92Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmBai3.cs",
+              "DocumentMoniker": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai3.cs",
+              "RelativeDocumentMoniker": "BTThietKeForm\\frmBai3.cs",
+              "ToolTip": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai3.cs",
+              "RelativeToolTip": "BTThietKeForm\\frmBai3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T14:34:44.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmChinh.cs",
+              "DocumentMoniker": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmChinh.cs",
+              "RelativeDocumentMoniker": "BTThietKeForm\\frmChinh.cs",
+              "ToolTip": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmChinh.cs",
+              "RelativeToolTip": "BTThietKeForm\\frmChinh.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIA6wCcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T14:53:20.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmChinh.cs [Design]",
+              "DocumentMoniker": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmChinh.cs",
+              "RelativeDocumentMoniker": "BTThietKeForm\\frmChinh.cs",
+              "ToolTip": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmChinh.cs [Design]",
+              "RelativeToolTip": "BTThietKeForm\\frmChinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T14:53:15.819Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmBai3.cs [Design]",
+              "DocumentMoniker": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai3.cs",
+              "RelativeDocumentMoniker": "BTThietKeForm\\frmBai3.cs",
+              "ToolTip": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai3.cs [Design]",
+              "RelativeToolTip": "BTThietKeForm\\frmBai3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T14:16:39.193Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmBai2.cs",
+              "DocumentMoniker": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai2.cs",
+              "RelativeDocumentMoniker": "BTThietKeForm\\frmBai2.cs",
+              "ToolTip": "D:\\Kinh te dai cuong\\2312747_NTNThanh_BTTH\\BTThietKeForm\\frmBai2.cs",
+              "RelativeToolTip": "BTThietKeForm\\frmBai2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T13:34:31.695Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
